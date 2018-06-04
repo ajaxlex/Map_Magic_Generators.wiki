@@ -1,9 +1,9 @@
-Ajaxlex's generators for Denis Pahunov's excellent [Map Magic](https://assetstore.unity.com/packages/tools/terrain/mapmagic-world-generator-56762)
+**Ajaxlex's** generators for **Denis Pahunov's** _excellent _[Map Magic](https://assetstore.unity.com/packages/tools/terrain/mapmagic-world-generator-56762)
 
 
-EdgeDetector
+### [EdgeDetector](https://github.com/ajaxlex/Map_Magic_Generators/wiki/EdgeDetector)
 Detects edges using a Sobel kernel.  Larger kernels will return wider areas.
 
-HeightFilter
+### [HeightFilter](https://github.com/ajaxlex/Map_Magic_Generators/wiki/HeightFilter)
 Returns the areas of the input that are between min and max height settings.
 
