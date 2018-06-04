@@ -1,0 +1,1 @@
+A height filter that allows upper and lower bounds to be set.
